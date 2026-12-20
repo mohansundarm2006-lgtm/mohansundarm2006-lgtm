@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 70" width="1080" height="70">
-<style>text{font-family:monospace;fill:#70f8d2;font-size:19px}.bold{font:bold 32px Arial,sans-serif;fill:#f4ffff}.pulse{animation:blink 3s ease-in-out infinite}.flow{stroke-dasharray:9 52;animation:travel 3s linear infinite}@keyframes blink{50%{opacity:.25}}@keyframes travel{to{stroke-dashoffset:-122}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><radialGradient id="bg" cx="75%" cy="65%" r="70%"><stop stop-color="#104648"/><stop offset="1" stop-color="#07141e"/></radialGradient></defs>
-<rect width="1080" height="70" rx="20" fill="url(#bg)"/><path stroke="#70f8d2" stroke-width="2" fill="none" d="M30 35H425l15-10 14 23 20-40 19 51 18-24H1050"/><circle class="pulse" cx="1047" cy="35" r="6" fill="#ffb686"/></svg>
