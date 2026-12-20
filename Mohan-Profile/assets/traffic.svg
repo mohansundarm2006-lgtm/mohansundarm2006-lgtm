@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 206" width="1080" height="206">
-<style>text{font-family:monospace;fill:#70f8d2;font-size:19px}.bold{font:bold 32px Arial,sans-serif;fill:#f4ffff}.pulse{animation:blink 3s ease-in-out infinite}.flow{stroke-dasharray:9 52;animation:travel 3s linear infinite}@keyframes blink{50%{opacity:.25}}@keyframes travel{to{stroke-dashoffset:-122}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><radialGradient id="bg" cx="75%" cy="65%" r="70%"><stop stop-color="#104648"/><stop offset="1" stop-color="#07141e"/></radialGradient></defs>
-<rect width="1080" height="206" rx="20" fill="url(#bg)"/><g stroke="#386265"><path id="route" d="M56 103H260L325 51H478M260 103L325 155H478M730 51H790L850 103H1020M730 155H790L850 103" fill="none" stroke="inherit" stroke-width="3"/>
-</g><use href="#route" class="flow" stroke="#70f8d2" style="stroke:#70f8d2"/>
-<circle cx="56" cy="103" r="8" fill="#70f8d2"/><circle class="pulse" cx="1020" cy="103" r="8" fill="#ffb686"/>
-<text x="48" y="78">TRAFFIC</text><text class="bold" x="500" y="61">99% Stable</text><text class="bold" x="500" y="165" style="fill:#ffb686">1% Canary</text><text x="863" y="78">CHECK ERRORS</text></svg>
